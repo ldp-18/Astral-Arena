@@ -1,0 +1,13 @@
+# Public material only. Binary builds belong in release attachments.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/PRIVACY.md
+!/COPYRIGHT.md
+!/THIRD_PARTY_NOTICES.md
+!/screenshots/
+!/screenshots/harbor.jpg
+!/screenshots/atlas.jpg
+!/screenshots/deck.jpg
